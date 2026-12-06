@@ -36,8 +36,8 @@
       "id": "1",
       "image": "images/1.png",
       "name": "KB red aura",
-      "sha256": "52978e13fb4ea762778708ef76ec2c277ec4238be9340f6a82199c20116f781b",
-      "size": 291985,
+      "sha256": "e48e6e874c7fee237f4241d86cd801760990de4a4d86aa0a304d615054961908",
+      "size": 51043,
       "targets": "both",
       "type": "mod",
       "version": "1.0"
