@@ -27,6 +27,20 @@
       "targets": "both",
       "type": "mod",
       "version": "1.1"
+    },
+    {
+      "author": "Andrey",
+      "description": "Replaces the sandy aura from T2T with a red aura from KB",
+      "file": "KB red aura.jtmod",
+      "game": "T2T",
+      "id": "1",
+      "image": "images/1.png",
+      "name": "KB red aura",
+      "sha256": "52978e13fb4ea762778708ef76ec2c277ec4238be9340f6a82199c20116f781b",
+      "size": 291985,
+      "targets": "both",
+      "type": "mod",
+      "version": "1.0"
     }
   ],
   "schema_version": 1
