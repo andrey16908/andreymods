@@ -1,0 +1,47 @@
+{
+  "mods": [
+    {
+      "author": "andreymods",
+      "description": "Replaces the regular knife from beginning of the game",
+      "file": "Broken Lion Sword.jtmod",
+      "game": "T2T",
+      "id": "broken-lion-sword",
+      "image": "images/broken-lion-sword.png",
+      "name": "Broken Lion Sword",
+      "sha256": "f47ba5207360a7615ec3566e3299863fc74b884867a9fd1beb68c5deab10ac12",
+      "size": 21786,
+      "targets": "both",
+      "type": "mod",
+      "version": "1.1"
+    },
+    {
+      "author": "andreymods",
+      "description": "Replaces the sandy kill aura from T2T with a red aura from KB",
+      "file": "KB red kill aura.jtmod",
+      "game": "T2T",
+      "id": "kb-red-kill-aura",
+      "image": "images/kb-red-kill-aura.png",
+      "name": "KB red kill aura",
+      "sha256": "6a9ac979174bc8ae9d76e68230a89e19129a0121a6b35ad1df43196fb4eff8e3",
+      "size": 51057,
+      "targets": "both",
+      "type": "mod",
+      "version": "1.0"
+    },
+    {
+      "author": "andreymods",
+      "description": "Improved model and texture for the original dagger",
+      "file": "New Dagger of Time.jtmod",
+      "game": "T2T",
+      "id": "new-dagger-of-time",
+      "image": "images/new-dagger-of-time.png",
+      "name": "New Dagger of Time",
+      "sha256": "aeb5f6c5a5e7813ad44a5637d89748ffb5cc7971eb004e1fc16cf8625d77dd4a",
+      "size": 816652,
+      "targets": "both",
+      "type": "mod",
+      "version": "1.1"
+    }
+  ],
+  "schema_version": 1
+}
