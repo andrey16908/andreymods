@@ -41,6 +41,34 @@
       "targets": "both",
       "type": "mod",
       "version": "1.1"
+    },
+    {
+      "author": "andreymods",
+      "description": "OG Kaileena model from WW in T2T style",
+      "file": "Kaileena WW T2T style.jtmod",
+      "game": "T2T",
+      "id": "kaileena-ww-t2t-style",
+      "image": "images/kaileena-ww-t2t-style.png",
+      "name": "Kaileena WW T2T style",
+      "sha256": "46117dde5062e9f44ae9b1d08f224e11a25a604fe0933bf92925f9779ed0bbe7",
+      "size": 397130,
+      "targets": "both",
+      "type": "mod",
+      "version": "1.0"
+    },
+    {
+      "author": "andreymods",
+      "description": "OG Kaileena model from WW",
+      "file": "Kaileena WW.jtmod",
+      "game": "T2T",
+      "id": "kaileena-ww",
+      "image": "images/kaileena-ww.png",
+      "name": "Kaileena WW",
+      "sha256": "74893f9e3be26df7b3667d03ce823f2ba4e19e1884b8977c18ba1fd160bf671e",
+      "size": 268945,
+      "targets": "both",
+      "type": "mod",
+      "version": "1.0"
     }
   ],
   "schema_version": 1
