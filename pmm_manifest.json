@@ -69,6 +69,34 @@
       "targets": "both",
       "type": "mod",
       "version": "1.0"
+    },
+    {
+      "author": "andreymods",
+      "description": "Kaileena WW head T2T body WW style",
+      "file": "Kaileena WW head T2T body WW style.jtmod",
+      "game": "T2T",
+      "id": "kaileena-ww-head-t2t-body-ww-style",
+      "image": "images/kaileena-ww-head-t2t-body-ww-style.png",
+      "name": "Kaileena WW head T2T body WW style",
+      "sha256": "aa097675fc2c607d1d752476a1317efb247cd29b31898ab82777f21ef191417a",
+      "size": 2656543,
+      "targets": "both",
+      "type": "mod",
+      "version": "1.0"
+    },
+    {
+      "author": "andreymods",
+      "description": "OG Kaileena model from WW in T2T style",
+      "file": "Kaileena WW head T2T body.jtmod",
+      "game": "T2T",
+      "id": "kaileena-ww-head-t2t-body",
+      "image": "images/kaileena-ww-head-t2t-body.png",
+      "name": "Kaileena WW head T2T body",
+      "sha256": "da6a7c6ff9a24193fb7685fad39a88569e619074bc56d42a1bdc043c49b312e4",
+      "size": 2428096,
+      "targets": "both",
+      "type": "mod",
+      "version": "1.0"
     }
   ],
   "schema_version": 1
