@@ -153,6 +153,62 @@
       "targets": "openjade",
       "type": "mod",
       "version": "1.0"
+    },
+    {
+      "author": "andreymods",
+      "description": "T2T Head KB prince With Medallion(shirtless)",
+      "file": "T2T Head KB prince With Medallion(shirtless).jtmod",
+      "game": "T2T",
+      "id": "t2t-head-kb-prince-with-medallion-shirtless",
+      "image": "images/t2t-head-kb-prince-with-medallion-shirtless.png",
+      "name": "T2T Head KB prince With Medallion(shirtless)",
+      "sha256": "df8c12a3fef44d81a628060704f46e3e22d773ec1a3731d8086a4343caf9e4b2",
+      "size": 14735773,
+      "targets": "openjade",
+      "type": "fix",
+      "version": "3.0"
+    },
+    {
+      "author": "andreymods",
+      "description": "T2T Head KB prince Without Medallion(shirtless)",
+      "file": "T2T Head KB prince Without Medallion(shirtless).jtmod",
+      "game": "T2T",
+      "id": "t2t-head-kb-prince-without-medallion-shirtless",
+      "image": "images/t2t-head-kb-prince-without-medallion-shirtless.png",
+      "name": "T2T Head KB prince Without Medallion(shirtless)",
+      "sha256": "ceace8fe86745929cc66d1075370bcec8f5c5c92a5c1da73c9c59a11578269f0",
+      "size": 14726138,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "1.0"
+    },
+    {
+      "author": "andreymods",
+      "description": "WW Head KB prince With Medallion(shirtless)",
+      "file": "WW Head KB prince With Medallion(shirtless).jtmod",
+      "game": "T2T",
+      "id": "ww-head-kb-prince-with-medallion-shirtless",
+      "image": "images/ww-head-kb-prince-with-medallion-shirtless.png",
+      "name": "WW Head KB prince With Medallion(shirtless)",
+      "sha256": "dc448e66437dc882c893f00a0a3c32d1ceffecde468b7d6f680512fb63e4c837",
+      "size": 12513501,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "1.0"
+    },
+    {
+      "author": "andreymods",
+      "description": "WW Head KB prince Without Medallion(shirtless)",
+      "file": "WW Head KB prince Without Medallion(shirtless).jtmod",
+      "game": "T2T",
+      "id": "ww-head-kb-prince-without-medallion-shirtless",
+      "image": "images/ww-head-kb-prince-without-medallion-shirtless.png",
+      "name": "WW Head KB prince Without Medallion(shirtless)",
+      "sha256": "7423fe5f743aeb8ca1d6f75884bcc40a519cf1d1082ef13be3ead6b796db8f52",
+      "size": 12494938,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "4.0"
     }
   ],
   "schema_version": 1
