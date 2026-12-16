@@ -97,6 +97,62 @@
       "targets": "both",
       "type": "mod",
       "version": "1.0"
+    },
+    {
+      "author": "andreymods",
+      "description": "T2T Head KB prince With Medallion",
+      "file": "T2T Head KB prince With Medallion.jtmod",
+      "game": "T2T",
+      "id": "t2t-head-kb-prince-with-medallion",
+      "image": "images/t2t-head-kb-prince-with-medallion.png",
+      "name": "T2T Head KB prince With Medallion",
+      "sha256": "a8bba17b585ccf2218b2a6d6dbaea6f07e45f2558d994ff4e5efd27605d92585",
+      "size": 24991140,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "1.0"
+    },
+    {
+      "author": "andreymods",
+      "description": "T2T Head KB prince Without Medallion",
+      "file": "T2T Head KB prince Without Medallion.jtmod",
+      "game": "T2T",
+      "id": "t2t-head-kb-prince-without-medallion",
+      "image": "images/t2t-head-kb-prince-without-medallion.png",
+      "name": "T2T Head KB prince Without Medallion",
+      "sha256": "aa64d71b88321cda8bfb5db94c4f951394e22982ff028766c0150e553e637b3f",
+      "size": 13905171,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "1.0"
+    },
+    {
+      "author": "andreymods",
+      "description": "WW Head KB prince With Medallion",
+      "file": "WW Head KB prince With Medallion.jtmod",
+      "game": "T2T",
+      "id": "ww-head-kb-prince-with-medallion",
+      "image": "images/ww-head-kb-prince-with-medallion.png",
+      "name": "WW Head KB prince With Medallion",
+      "sha256": "f85bf8a312338fb1e908133663db546c26ee48d848c2a53995afdaad33545da4",
+      "size": 34164045,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "1.0"
+    },
+    {
+      "author": "andreymods",
+      "description": "WW Head KB prince With Medallion",
+      "file": "WW Head KB prince Without Medallion.jtmod",
+      "game": "T2T",
+      "id": "ww-head-kb-prince-without-medallion",
+      "image": "images/ww-head-kb-prince-without-medallion.png",
+      "name": "WW Head KB prince Without Medallion",
+      "sha256": "ed3ae93de197f88cb439a00fc63f83f6849cee3a572695eb970c65c3f76908b4",
+      "size": 22875006,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "1.0"
     }
   ],
   "schema_version": 1
